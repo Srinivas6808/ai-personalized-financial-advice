@@ -289,3 +289,6 @@ Email: <your-email>
 This project is intended for educational and portfolio purposes.
 
 If this project is derived from or built upon an open-source template, please ensure compliance with the original project's license and retain any required copyright notices.
+## Acknowledgements
+
+This project is based on an open-source FinanceGPT template and has been customized and extended with additional features, UI enhancements, analytics workflows, and AI-powered financial recommendation capabilities for educational and portfolio purposes.
